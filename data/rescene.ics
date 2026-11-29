@@ -2039,6 +2039,16 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1149998@rescene-todo
+DTSTAMP:20261129T000000Z
+DTSTART:20261129T050000Z
+DTEND:20261129T060000Z
+SUMMARY:[리센느] Whosfan Store <PULSE> 대면/개인 영상통화 팬사
+ 인회 이벤트
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/86768ccd
+URL:https://s.blip.kr/s/86768ccd
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1147003@rescene-todo
 DTSTAMP:20261129T000000Z
 DTSTART:20261129T091000Z
@@ -2057,6 +2067,17 @@ DESCRIPTION:행사 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1149995@rescene-todo
+DTSTAMP:20261201T000000Z
+DTSTART:20261201T043000Z
+DTEND:20261201T053000Z
+SUMMARY:[리센느] 와키윌리 with 원이 콜라보 팝업 [윈터 홈
+ 파티]
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/b7bd0f39
+LOCATION:아이파크몰 용산점 6층 더 코너 팝업
+URL:https://s.blip.kr/s/b7bd0f39
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6a98f652301866263741bcec@rescene-todo

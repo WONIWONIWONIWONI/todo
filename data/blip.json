@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:31:06+09:00",
+ "updated": "2026-11-30T03:01:13+09:00",
  "mnet_updated": "2026-11-23T21:31:07+09:00",
  "mnet_hash": "8b7e8a212804980c",
  "months": {
@@ -1892,6 +1892,17 @@
     "link": "https://s.blip.kr/s/e42b4e20"
    },
    {
+    "id": "1149998",
+    "date": "2026-11-29",
+    "end": "2026-11-29",
+    "time": "14:00",
+    "title": "Whosfan Store <PULSE> 대면/개인 영상통화 팬사인회 이벤트",
+    "type": "공연",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/86768ccd"
+   },
+   {
     "id": "1147003",
     "date": "2026-11-29",
     "end": "2026-11-29",
@@ -1901,6 +1912,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/d368e07b"
+   },
+   {
+    "id": "1149995",
+    "date": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "13:30",
+    "title": "와키윌리 with 원이 콜라보 팝업 [윈터 홈파티]",
+    "type": "공연",
+    "place": "아이파크몰 용산점 6층 더 코너 팝업",
+    "members": [
+     "원이"
+    ],
+    "link": "https://s.blip.kr/s/b7bd0f39"
    },
    {
     "id": "1109822",
@@ -2039,6 +2063,17 @@
     "link": "https://s.blip.kr/s/b587aff0"
    },
    {
+    "id": "1149998",
+    "date": "2026-11-29",
+    "end": "2026-11-29",
+    "time": "14:00",
+    "title": "Whosfan Store <PULSE> 대면/개인 영상통화 팬사인회 이벤트",
+    "type": "공연",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/86768ccd"
+   },
+   {
     "id": "1147003",
     "date": "2026-11-29",
     "end": "2026-11-29",
@@ -2048,6 +2083,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/d368e07b"
+   },
+   {
+    "id": "1149995",
+    "date": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "13:30",
+    "title": "와키윌리 with 원이 콜라보 팝업 [윈터 홈파티]",
+    "type": "공연",
+    "place": "아이파크몰 용산점 6층 더 코너 팝업",
+    "members": [
+     "원이"
+    ],
+    "link": "https://s.blip.kr/s/b7bd0f39"
    },
    {
     "id": "1109822",
