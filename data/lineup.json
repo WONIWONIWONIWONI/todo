@@ -1,12 +1,7 @@
 {
- "updated": "2026-11-29T00:21:32+09:00",
+ "updated": "2026-11-30T00:21:51+09:00",
  "shows": {
   "inkigayo": {
-   "2026-11-01": {
-    "rescene": false,
-    "ep": "1329",
-    "link": "https://programs.sbs.co.kr/enter/gayo/board/54772?cmd=view&page=1&board_no=152274"
-   },
    "2026-11-08": {
     "rescene": true,
     "ep": "1330",
