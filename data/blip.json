@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:01:11+09:00",
+ "updated": "2026-11-29T19:31:06+09:00",
  "mnet_updated": "2026-11-23T21:31:07+09:00",
  "mnet_hash": "8b7e8a212804980c",
  "months": {
@@ -1969,6 +1969,19 @@
     "link": "https://s.blip.kr/s/0f3ccb74"
    },
    {
+    "id": "1149817",
+    "date": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "",
+    "title": "MC <2026 MBC 방송연예대상>",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/cbd450c9"
+   },
+   {
     "id": "1148557",
     "date": "2027-01-10",
     "end": "2027-01-10",
@@ -2103,6 +2116,19 @@
     "link": "https://s.blip.kr/s/0f3ccb74"
    },
    {
+    "id": "1149817",
+    "date": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "",
+    "title": "MC <2026 MBC 방송연예대상>",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/cbd450c9"
+   },
+   {
     "id": "1148557",
     "date": "2027-01-10",
     "end": "2027-01-10",
@@ -2191,6 +2217,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/b587aff0"
+   },
+   {
+    "id": "1149817",
+    "date": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "",
+    "title": "MC <2026 MBC 방송연예대상>",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/cbd450c9"
    },
    {
     "id": "1148557",
