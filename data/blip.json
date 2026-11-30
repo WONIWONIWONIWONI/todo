@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:01:13+09:00",
+ "updated": "2026-11-30T15:31:09+09:00",
  "mnet_updated": "2026-11-23T21:31:07+09:00",
  "mnet_hash": "8b7e8a212804980c",
  "months": {
@@ -2037,17 +2037,6 @@
     "place": "서울 올림픽공원 올림픽홀",
     "members": [],
     "link": "https://s.blip.kr/s/c216793d"
-   },
-   {
-    "id": "1141363",
-    "date": "2027-02-21",
-    "end": "2027-02-21",
-    "time": "",
-    "title": "〈NOTES : BLOOMING〉",
-    "type": "공연",
-    "place": "서울 올림픽공원 올림픽홀",
-    "members": [],
-    "link": "https://s.blip.kr/s/7008d2e5"
    }
   ],
   "2026-12": [
