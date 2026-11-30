@@ -2058,6 +2058,16 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/d368e07b
 URL:https://s.blip.kr/s/d368e07b
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1150164@rescene-todo
+DTSTAMP:20261130T000000Z
+DTSTART:20261130T013000Z
+DTEND:20261130T023000Z
+SUMMARY:[리센느] 위드뮤 <PULSE> 발매 기념 온/오프라인 럭키
+ 드로우 이벤트 안내 (Notice)
+DESCRIPTION:굿즈 · blip · https://s.blip.kr/s/51edd9fe
+URL:https://s.blip.kr/s/51edd9fe
+END:VEVENT
+BEGIN:VEVENT
 UID:mnet-6b002a95a938105b2805bb9b@rescene-todo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:31:09+09:00",
+ "updated": "2026-11-30T16:01:08+09:00",
  "mnet_updated": "2026-11-23T21:31:07+09:00",
  "mnet_hash": "8b7e8a212804980c",
  "months": {
@@ -1914,6 +1914,17 @@
     "link": "https://s.blip.kr/s/d368e07b"
    },
    {
+    "id": "1150164",
+    "date": "2026-11-30",
+    "end": "2026-12-04",
+    "time": "10:30",
+    "title": "위드뮤 <PULSE> 발매 기념 온/오프라인 럭키드로우 이벤트 안내 (Notice)",
+    "type": "굿즈",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/51edd9fe"
+   },
+   {
     "id": "1149995",
     "date": "2026-12-01",
     "end": "2026-12-01",
@@ -2072,6 +2083,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/d368e07b"
+   },
+   {
+    "id": "1150164",
+    "date": "2026-11-30",
+    "end": "2026-12-04",
+    "time": "10:30",
+    "title": "위드뮤 <PULSE> 발매 기념 온/오프라인 럭키드로우 이벤트 안내 (Notice)",
+    "type": "굿즈",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/51edd9fe"
    },
    {
     "id": "1149995",
