@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:31:07+09:00",
+ "updated": "2026-11-30T20:31:08+09:00",
  "mnet_updated": "2026-11-23T21:31:07+09:00",
  "mnet_hash": "8b7e8a212804980c",
  "months": {
@@ -1925,6 +1925,17 @@
     "link": "https://s.blip.kr/s/51edd9fe"
    },
    {
+    "id": "1150348",
+    "date": "2026-11-30",
+    "end": "2026-11-30",
+    "time": "20:00",
+    "title": "BASE NOTE",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/09309a63"
+   },
+   {
     "id": "1149995",
     "date": "2026-12-01",
     "end": "2026-12-01",
@@ -2105,6 +2116,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/51edd9fe"
+   },
+   {
+    "id": "1150348",
+    "date": "2026-11-30",
+    "end": "2026-11-30",
+    "time": "20:00",
+    "title": "BASE NOTE",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/09309a63"
    },
    {
     "id": "1149995",
