@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:01:08+09:00",
+ "updated": "2026-12-01T03:01:08+09:00",
  "mnet_updated": "2026-12-01T00:01:08+09:00",
  "mnet_hash": "e33f9c3110e376cd",
  "months": {
@@ -1456,6 +1456,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/abdd74b7"
+   },
+   {
+    "id": "1150160",
+    "date": "2026-11-12",
+    "end": "2026-11-12",
+    "time": "",
+    "title": "BIODANCE X WONI 대면 팬사인회 💗",
+    "type": "공연",
+    "place": "",
+    "members": [
+     "원이"
+    ],
+    "link": "https://s.blip.kr/s/d37eb6fb"
    },
    {
     "id": "1142370",

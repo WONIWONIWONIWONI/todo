@@ -1336,6 +1336,15 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1150160@rescene-todo
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:[리센느] BIODANCE X WONI 대면 팬사인회 💗
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/d37eb6fb
+URL:https://s.blip.kr/s/d37eb6fb
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1142370@rescene-todo
 DTSTAMP:20261112T000000Z
 DTSTART:20261112T010000Z
