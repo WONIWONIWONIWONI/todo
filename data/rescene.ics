@@ -1778,6 +1778,16 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1150630@rescene-todo
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261226
+SUMMARY:[리센느] <PHOTOISM X 리센느 제나> 아티스트 프레임 
+ 및 스내피즘 오픈 안내
+DESCRIPTION:이벤트 · blip · https://s.blip.kr/s/01f7ae11
+URL:https://s.blip.kr/s/01f7ae11
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-731507@rescene-todo
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261127
@@ -1816,6 +1826,16 @@ DESCRIPTION:기념일 · Mnet Plus · https://artist.mnetplus.world/main/st
  g/rescene-official/schedule/2026/11
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1150628@rescene-todo
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261228
+SUMMARY:[리센느] <PHOTOISM X 리센느 미나미> 아티스트 프레임
+  및 스내피즘 오픈
+DESCRIPTION:이벤트 · blip · https://s.blip.kr/s/cbb505df
+URL:https://s.blip.kr/s/cbb505df
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-731397@rescene-todo

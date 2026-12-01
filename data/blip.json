@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:01:08+09:00",
+ "updated": "2026-12-01T17:01:08+09:00",
  "mnet_updated": "2026-12-01T00:01:08+09:00",
  "mnet_hash": "e33f9c3110e376cd",
  "months": {
@@ -1866,6 +1866,19 @@
     "link": "https://s.blip.kr/s/03031e8f"
    },
    {
+    "id": "1150630",
+    "date": "2026-11-27",
+    "end": "2026-12-25",
+    "time": "",
+    "title": "<PHOTOISM X 리센느 제나> 아티스트 프레임 및 스내피즘 오픈 안내",
+    "type": "이벤트",
+    "place": "",
+    "members": [
+     "제나"
+    ],
+    "link": "https://s.blip.kr/s/01f7ae11"
+   },
+   {
     "id": "731507",
     "date": "2026-11-27",
     "end": "2026-11-27",
@@ -1890,6 +1903,19 @@
      "미나미"
     ],
     "link": "https://s.blip.kr/s/99b7d51d"
+   },
+   {
+    "id": "1150628",
+    "date": "2026-11-29",
+    "end": "2026-12-27",
+    "time": "",
+    "title": "<PHOTOISM X 리센느 미나미> 아티스트 프레임 및 스내피즘 오픈",
+    "type": "이벤트",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/cbb505df"
    },
    {
     "id": "731397",
@@ -2096,6 +2122,32 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/b587aff0"
+   },
+   {
+    "id": "1150630",
+    "date": "2026-11-27",
+    "end": "2026-12-25",
+    "time": "",
+    "title": "<PHOTOISM X 리센느 제나> 아티스트 프레임 및 스내피즘 오픈 안내",
+    "type": "이벤트",
+    "place": "",
+    "members": [
+     "제나"
+    ],
+    "link": "https://s.blip.kr/s/01f7ae11"
+   },
+   {
+    "id": "1150628",
+    "date": "2026-11-29",
+    "end": "2026-12-27",
+    "time": "",
+    "title": "<PHOTOISM X 리센느 미나미> 아티스트 프레임 및 스내피즘 오픈",
+    "type": "이벤트",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/cbb505df"
    },
    {
     "id": "1149998",
@@ -2333,6 +2385,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/b587aff0"
+   },
+   {
+    "id": "1150628",
+    "date": "2026-11-29",
+    "end": "2026-12-27",
+    "time": "",
+    "title": "<PHOTOISM X 리센느 미나미> 아티스트 프레임 및 스내피즘 오픈",
+    "type": "이벤트",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/cbb505df"
    },
    {
     "id": "1149817",
