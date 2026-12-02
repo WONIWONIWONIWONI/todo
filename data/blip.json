@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:31:09+09:00",
+ "updated": "2026-12-02T16:01:09+09:00",
  "mnet_updated": "2026-12-01T00:01:08+09:00",
  "mnet_hash": "e33f9c3110e376cd",
  "months": {
@@ -1975,6 +1975,17 @@
     "link": "https://s.blip.kr/s/09309a63"
    },
    {
+    "id": "1151554",
+    "date": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "08:25",
+    "title": "2026 KGMA 백스테이지에서 만난 RESCENE (리센느)🏆",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/fe471b61"
+   },
+   {
     "id": "1149995",
     "date": "2026-12-01",
     "end": "2026-12-01",
@@ -2203,6 +2214,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/09309a63"
+   },
+   {
+    "id": "1151554",
+    "date": "2026-12-01",
+    "end": "2026-12-01",
+    "time": "08:25",
+    "title": "2026 KGMA 백스테이지에서 만난 RESCENE (리센느)🏆",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/fe471b61"
    },
    {
     "id": "1149995",
