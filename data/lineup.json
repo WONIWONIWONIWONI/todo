@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:21:51+09:00",
+ "updated": "2026-12-03T18:21:44+09:00",
  "shows": {
   "inkigayo": {
    "2026-11-08": {
@@ -43,6 +43,11 @@
     "rescene": false,
     "ep": "",
     "link": "https://program.kbs.co.kr/2tv/enter/musicbank/board.html?smenu=9725de&bbs_loc=T2000-0027-04-22552,read,,390,1534307"
+   },
+   "2026-12-04": {
+    "rescene": false,
+    "ep": "",
+    "link": "https://program.kbs.co.kr/2tv/enter/musicbank/board.html?smenu=9725de&bbs_loc=T2000-0027-04-22552,read,,391,1534765"
    }
   },
   "musiccore": {
@@ -64,6 +69,11 @@
    "2026-11-28": {
     "rescene": false,
     "ep": "972",
+    "link": "https://playvod.imbc.com/Templete/PreView?bid=1000788100000100000"
+   },
+   "2026-12-05": {
+    "rescene": false,
+    "ep": "973",
     "link": "https://playvod.imbc.com/Templete/PreView?bid=1000788100000100000"
    }
   }
