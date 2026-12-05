@@ -2067,6 +2067,18 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/f18f6c00
 URL:https://s.blip.kr/s/f18f6c00
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b135b5d9daac861d1f1e6f9@rescene-todo
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T060000Z
+DTEND:20261219T070000Z
+SUMMARY:[리센느] [PULSE] 대면/영상통화 팬사인회 by MYSTAR GOOD
+ S
+DESCRIPTION:팬사인회 · Mnet Plus · https://artist.mnetplus.world/main
+ /stg/rescene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:mnet-6af50e7574c3d63faa38c626@rescene-todo
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
