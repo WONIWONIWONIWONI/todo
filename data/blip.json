@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:01:07+09:00",
+ "updated": "2026-12-05T16:31:07+09:00",
  "mnet_updated": "2026-12-05T10:01:06+09:00",
  "mnet_hash": "e5263f0ff1fa73f9",
  "months": {
@@ -2028,7 +2028,7 @@
     "date": "2026-12-05",
     "end": "2026-12-05",
     "time": "16:00",
-    "title": "AAA 2026 in Kaohsiung",
+    "title": "AAA 2026 in Kaohsiung RED CARPET",
     "type": "공연",
     "place": "Kaohsiung National Stadium",
     "members": [],
@@ -2044,17 +2044,6 @@
     "place": "Kaohsiung National Stadium",
     "members": [],
     "link": "https://s.blip.kr/s/e7c93451"
-   },
-   {
-    "id": "1120214",
-    "date": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "18:00",
-    "title": "AAA 2026 in Kaohsiung",
-    "type": "공연",
-    "place": "Kaohsiung National Stadium",
-    "members": [],
-    "link": "https://s.blip.kr/s/321d9d78"
    },
    {
     "id": "1151905",
@@ -2303,7 +2292,7 @@
     "date": "2026-12-05",
     "end": "2026-12-05",
     "time": "16:00",
-    "title": "AAA 2026 in Kaohsiung",
+    "title": "AAA 2026 in Kaohsiung RED CARPET",
     "type": "공연",
     "place": "Kaohsiung National Stadium",
     "members": [],
@@ -2319,17 +2308,6 @@
     "place": "Kaohsiung National Stadium",
     "members": [],
     "link": "https://s.blip.kr/s/e7c93451"
-   },
-   {
-    "id": "1120214",
-    "date": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "18:00",
-    "title": "AAA 2026 in Kaohsiung",
-    "type": "공연",
-    "place": "Kaohsiung National Stadium",
-    "members": [],
-    "link": "https://s.blip.kr/s/321d9d78"
    },
    {
     "id": "1151905",

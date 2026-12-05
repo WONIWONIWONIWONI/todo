@@ -1961,7 +1961,7 @@ UID:blip-1152773@rescene-todo
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T070000Z
 DTEND:20261205T080000Z
-SUMMARY:[리센느] AAA 2026 in Kaohsiung
+SUMMARY:[리센느] AAA 2026 in Kaohsiung RED CARPET
 DESCRIPTION:공연 · blip · https://s.blip.kr/s/94772fdc
 LOCATION:Kaohsiung National Stadium
 URL:https://s.blip.kr/s/94772fdc
@@ -1975,16 +1975,6 @@ SUMMARY:[리센느] AAA 2026 in Kaohsiung
 DESCRIPTION:공연 · blip · https://s.blip.kr/s/e7c93451
 LOCATION:Kaohsiung National Stadium
 URL:https://s.blip.kr/s/e7c93451
-END:VEVENT
-BEGIN:VEVENT
-UID:blip-1120214@rescene-todo
-DTSTAMP:20261206T000000Z
-DTSTART:20261206T090000Z
-DTEND:20261206T100000Z
-SUMMARY:[리센느] AAA 2026 in Kaohsiung
-DESCRIPTION:공연 · blip · https://s.blip.kr/s/321d9d78
-LOCATION:Kaohsiung National Stadium
-URL:https://s.blip.kr/s/321d9d78
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6ae5f5805e04b81dc54f1f02@rescene-todo
