@@ -1957,6 +1957,16 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1152773@rescene-todo
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T070000Z
+DTEND:20261205T080000Z
+SUMMARY:[리센느] AAA 2026 in Kaohsiung
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/94772fdc
+LOCATION:Kaohsiung National Stadium
+URL:https://s.blip.kr/s/94772fdc
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1109822@rescene-todo
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T090000Z
