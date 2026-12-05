@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:31:07+09:00",
+ "updated": "2026-12-05T23:31:07+09:00",
  "mnet_updated": "2026-12-05T10:01:06+09:00",
  "mnet_hash": "e5263f0ff1fa73f9",
  "months": {
@@ -2024,6 +2024,17 @@
     "link": "https://s.blip.kr/s/caf67779"
    },
    {
+    "id": "1152767",
+    "date": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "20:00",
+    "title": "‘PULSE’ Showcase Behind",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/bc1b8c86"
+   },
+   {
     "id": "1152773",
     "date": "2026-12-05",
     "end": "2026-12-05",
@@ -2284,6 +2295,17 @@
      "제나"
     ],
     "link": "https://s.blip.kr/s/caf67779"
+   },
+   {
+    "id": "1152767",
+    "date": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "20:00",
+    "title": "‘PULSE’ Showcase Behind",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/bc1b8c86"
    },
    {
     "id": "1152773",
