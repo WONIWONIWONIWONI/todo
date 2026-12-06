@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:31:07+09:00",
+ "updated": "2026-12-07T01:01:10+09:00",
  "mnet_updated": "2026-12-05T10:01:06+09:00",
  "mnet_hash": "e5263f0ff1fa73f9",
  "months": {
@@ -2146,19 +2146,6 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/845d1be6"
-   },
-   {
-    "id": "1152997",
-    "date": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "18:30",
-    "title": "놀면 뭐하니? '95 MBC 서울가요제",
-    "type": "방송",
-    "place": "",
-    "members": [
-     "미나미"
-    ],
-    "link": "https://s.blip.kr/s/83b2deab"
    }
   ],
   "2026-12": [
