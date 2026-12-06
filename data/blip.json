@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:31:06+09:00",
+ "updated": "2026-12-06T21:01:07+09:00",
  "mnet_updated": "2026-12-05T10:01:06+09:00",
  "mnet_hash": "e5263f0ff1fa73f9",
  "months": {
@@ -2057,6 +2057,17 @@
     "link": "https://s.blip.kr/s/e7c93451"
    },
    {
+    "id": "1153305",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "17:00",
+    "title": "[🐦] [🎬]  원이가 예측한 미래  🔗 https://t.co/GjjxH3vEwj  #RESCENE #리센느 #リセンヌ https://t.co/a4iNIAbDqP",
+    "type": "기타",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/a49cbd67"
+   },
+   {
     "id": "1152822",
     "date": "2026-12-06",
     "end": "2026-12-06",
@@ -2148,31 +2159,6 @@
     "place": "도쿄 MUFG 스타디움 (국립경기장)",
     "members": [],
     "link": "https://s.blip.kr/s/f615cde7"
-   },
-   {
-    "id": "1151906",
-    "date": "2026-12-17",
-    "end": "2026-12-17",
-    "time": "19:00",
-    "title": "UP코노2",
-    "type": "방송",
-    "place": "",
-    "members": [
-     "메이",
-     "제나"
-    ],
-    "link": "https://s.blip.kr/s/f18f6c00"
-   },
-   {
-    "id": "1131475",
-    "date": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "",
-    "title": "2026 SBS 가요대전",
-    "type": "공연",
-    "place": "KINTEX",
-    "members": [],
-    "link": "https://s.blip.kr/s/0f3ccb74"
    }
   ],
   "2026-12": [
