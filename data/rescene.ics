@@ -1966,6 +1966,15 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1153460@rescene-todo
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[리센느] 2026 AAA <Iconic Artist> 수상 🏆
+DESCRIPTION:기념일 · blip · https://s.blip.kr/s/2eb55b54
+URL:https://s.blip.kr/s/2eb55b54
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1152773@rescene-todo
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T070000Z
@@ -1986,6 +1995,25 @@ LOCATION:Kaohsiung National Stadium
 URL:https://s.blip.kr/s/e7c93451
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1153363@rescene-todo
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:[리센느] 2026 AAA <Best Artist> 수상 🏆
+DESCRIPTION:기념일 · blip · https://s.blip.kr/s/b89b560b
+URL:https://s.blip.kr/s/b89b560b
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1153421@rescene-todo
+DTSTAMP:20261206T000000Z
+DTSTART:20261206T070000Z
+DTEND:20261206T080000Z
+SUMMARY:[리센느] AAA 2026 in Kaohsiung RED CARPET
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/b1437b96
+LOCATION:Kaohsiung National Stadium
+URL:https://s.blip.kr/s/b1437b96
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1153305@rescene-todo
 DTSTAMP:20261206T000000Z
 DTSTART:20261206T080000Z
@@ -1995,6 +2023,15 @@ SUMMARY:[리센느] [🐦] [🎬]  원이가 예측한 미래  🔗 https:/
  P
 DESCRIPTION:기타 · blip · https://s.blip.kr/s/a49cbd67
 URL:https://s.blip.kr/s/a49cbd67
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1153393@rescene-todo
+DTSTAMP:20261206T000000Z
+DTSTART:20261206T080000Z
+DTEND:20261206T090000Z
+SUMMARY:[리센느] 안녕하세요원이입니다잘부탁드립니다
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/17c54507
+URL:https://s.blip.kr/s/17c54507
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1152822@rescene-todo
@@ -2036,6 +2073,16 @@ DESCRIPTION:팬사인회 · Mnet Plus · https://artist.mnetplus.world/main
  /stg/rescene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1153461@rescene-todo
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T110000Z
+DTEND:20261208T120000Z
+SUMMARY:[리센느] WITHMUU <PULSE> 개인 영상통화 팬사인회 이벤
+ 트
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/421a52cb
+URL:https://s.blip.kr/s/421a52cb
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1151905@rescene-todo
@@ -2124,6 +2171,16 @@ DTEND:20261217T110000Z
 SUMMARY:[리센느] UP코노2
 DESCRIPTION:방송 · blip · https://s.blip.kr/s/f18f6c00
 URL:https://s.blip.kr/s/f18f6c00
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1153462@rescene-todo
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T050000Z
+DTEND:20261219T060000Z
+SUMMARY:[리센느] MY STAR GOODS <PULSE> 대면/개인 영상통화 팬사
+ 인회 이벤트
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/e014c078
+URL:https://s.blip.kr/s/e014c078
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6b135b5d9daac861d1f1e6f9@rescene-todo

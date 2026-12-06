@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:01:07+09:00",
+ "updated": "2026-12-07T03:01:06+09:00",
  "mnet_updated": "2026-12-05T10:01:06+09:00",
  "mnet_hash": "e5263f0ff1fa73f9",
  "months": {
@@ -2035,6 +2035,17 @@
     "link": "https://s.blip.kr/s/bc1b8c86"
    },
    {
+    "id": "1153460",
+    "date": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "",
+    "title": "2026 AAA <Iconic Artist> 수상 🏆",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/2eb55b54"
+   },
+   {
     "id": "1152773",
     "date": "2026-12-05",
     "end": "2026-12-05",
@@ -2057,6 +2068,28 @@
     "link": "https://s.blip.kr/s/e7c93451"
    },
    {
+    "id": "1153363",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "",
+    "title": "2026 AAA <Best Artist> 수상 🏆",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/b89b560b"
+   },
+   {
+    "id": "1153421",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "16:00",
+    "title": "AAA 2026 in Kaohsiung RED CARPET",
+    "type": "공연",
+    "place": "Kaohsiung National Stadium",
+    "members": [],
+    "link": "https://s.blip.kr/s/b1437b96"
+   },
+   {
     "id": "1153305",
     "date": "2026-12-06",
     "end": "2026-12-06",
@@ -2066,6 +2099,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/a49cbd67"
+   },
+   {
+    "id": "1153393",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "17:00",
+    "title": "안녕하세요원이입니다잘부탁드립니다",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "원이"
+    ],
+    "link": "https://s.blip.kr/s/17c54507"
    },
    {
     "id": "1152822",
@@ -2099,6 +2145,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/226c7957"
+   },
+   {
+    "id": "1153461",
+    "date": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "20:00",
+    "title": "WITHMUU <PULSE> 개인 영상통화 팬사인회 이벤트",
+    "type": "공연",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/421a52cb"
    },
    {
     "id": "1151905",
@@ -2280,6 +2337,17 @@
     "link": "https://s.blip.kr/s/bc1b8c86"
    },
    {
+    "id": "1153460",
+    "date": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "",
+    "title": "2026 AAA <Iconic Artist> 수상 🏆",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/2eb55b54"
+   },
+   {
     "id": "1152773",
     "date": "2026-12-05",
     "end": "2026-12-05",
@@ -2302,6 +2370,41 @@
     "link": "https://s.blip.kr/s/e7c93451"
    },
    {
+    "id": "1153363",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "",
+    "title": "2026 AAA <Best Artist> 수상 🏆",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/b89b560b"
+   },
+   {
+    "id": "1153421",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "16:00",
+    "title": "AAA 2026 in Kaohsiung RED CARPET",
+    "type": "공연",
+    "place": "Kaohsiung National Stadium",
+    "members": [],
+    "link": "https://s.blip.kr/s/b1437b96"
+   },
+   {
+    "id": "1153393",
+    "date": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "17:00",
+    "title": "안녕하세요원이입니다잘부탁드립니다",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "원이"
+    ],
+    "link": "https://s.blip.kr/s/17c54507"
+   },
+   {
     "id": "1152822",
     "date": "2026-12-06",
     "end": "2026-12-06",
@@ -2311,6 +2414,17 @@
     "place": "Kaohsiung National Stadium",
     "members": [],
     "link": "https://s.blip.kr/s/8339035d"
+   },
+   {
+    "id": "1153461",
+    "date": "2026-12-08",
+    "end": "2026-12-08",
+    "time": "20:00",
+    "title": "WITHMUU <PULSE> 개인 영상통화 팬사인회 이벤트",
+    "type": "공연",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/421a52cb"
    },
    {
     "id": "1151905",
@@ -2396,6 +2510,17 @@
      "제나"
     ],
     "link": "https://s.blip.kr/s/f18f6c00"
+   },
+   {
+    "id": "1153462",
+    "date": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "14:00",
+    "title": "MY STAR GOODS <PULSE> 대면/개인 영상통화 팬사인회 이벤트",
+    "type": "공연",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/e014c078"
    },
    {
     "id": "1131475",
