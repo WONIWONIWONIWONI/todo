@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:21:38+09:00",
+ "updated": "2026-12-12T00:21:59+09:00",
  "shows": {
   "inkigayo": {
    "2026-11-15": {
@@ -24,11 +24,6 @@
    }
   },
   "musicbank": {
-   "2026-11-13": {
-    "rescene": true,
-    "ep": "",
-    "link": "https://program.kbs.co.kr/2tv/enter/musicbank/board.html?smenu=9725de&bbs_loc=T2000-0027-04-22552,read,,388,1533352"
-   },
    "2026-11-20": {
     "rescene": false,
     "ep": "",
