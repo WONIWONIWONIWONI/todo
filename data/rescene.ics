@@ -2331,6 +2331,17 @@ LOCATION:인천 남동체육관
 URL:https://s.blip.kr/s/ccaeb31f
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b1bc230cec03038848ccd89@rescene-todo
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:[리센느] 2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2027/02
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/0
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1141361@rescene-todo
 DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -2368,6 +2379,17 @@ DTEND;VALUE=DATE:20270302
 SUMMARY:[리센느] 'YoYo' 발매 3주년
 DESCRIPTION:기념일 · blip · https://s.blip.kr/s/01528e04
 URL:https://s.blip.kr/s/01528e04
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b1bc273cec03038848ccd8a@rescene-todo
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:[리센느] 🎂 RESCENE 3RD ANNIVERSARY 🎂
+DESCRIPTION:기념일 · Mnet Plus · https://artist.mnetplus.world/main/st
+ g/rescene-official/schedule/2027/03
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/0
+ 3
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-730747@rescene-todo

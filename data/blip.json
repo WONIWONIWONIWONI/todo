@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-11T18:01:11+09:00",
- "mnet_updated": "2026-12-05T10:01:06+09:00",
- "mnet_hash": "e5263f0ff1fa73f9",
+ "mnet_updated": "2026-12-11T18:31:13+09:00",
+ "mnet_hash": "c136e0c45a5e8df6",
  "months": {
   "2026-10": [
    {
@@ -3326,7 +3326,23 @@
    }
   ],
   "2027-01": [],
-  "2027-02": [],
-  "2027-03": []
+  "2027-02": [
+   {
+    "id": "6b1bc230cec03038848ccd89",
+    "date": "2027-02-19",
+    "time": "",
+    "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
+    "type": "공연"
+   }
+  ],
+  "2027-03": [
+   {
+    "id": "6b1bc273cec03038848ccd8a",
+    "date": "2027-03-26",
+    "time": "",
+    "title": "🎂 RESCENE 3RD ANNIVERSARY 🎂",
+    "type": "기념일"
+   }
+  ]
  }
 }
