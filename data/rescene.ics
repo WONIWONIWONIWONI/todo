@@ -2174,6 +2174,15 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1155708@rescene-todo
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T080000Z
+DTEND:20261211T090000Z
+SUMMARY:[리센느] 대기실꾸미기
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/9c53b9ed
+URL:https://s.blip.kr/s/9c53b9ed
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1147604@rescene-todo
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T110000Z
