@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-11T18:01:11+09:00",
- "mnet_updated": "2026-12-11T18:31:13+09:00",
- "mnet_hash": "c136e0c45a5e8df6",
+ "mnet_updated": "2026-12-11T19:01:09+09:00",
+ "mnet_hash": "2b7f57ca345a386c",
  "months": {
   "2026-10": [
    {
@@ -3304,10 +3304,17 @@
     "type": "팬사인회"
    },
    {
+    "id": "6b1bc40ecec03038848ccd90",
+    "date": "2026-12-12",
+    "time": "18:30",
+    "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+    "type": "방송"
+   },
+   {
     "id": "6adc139b5aa3932ecf5898af",
     "date": "2026-12-13",
     "time": "",
-    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
     "type": "방송"
    },
    {
@@ -3321,8 +3328,15 @@
     "id": "6af50e7574c3d63faa38c626",
     "date": "2026-12-24",
     "time": "",
-    "title": "2026 SBS 가요대전",
-    "type": "공연"
+    "title": "2026 SBS 가요대전 30th",
+    "type": "방송"
+   },
+   {
+    "id": "6b1bc554cec03038848ccd91",
+    "date": "2026-12-29",
+    "time": "20:50",
+    "title": "2026 MBC 방송연예대상",
+    "type": "방송"
    }
   ],
   "2027-01": [],

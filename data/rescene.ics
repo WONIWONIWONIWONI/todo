@@ -2193,6 +2193,17 @@ DESCRIPTION:굿즈 · blip · https://s.blip.kr/s/845d1be6
 URL:https://s.blip.kr/s/845d1be6
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b1bc40ecec03038848ccd90@rescene-todo
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T093000Z
+DTEND:20261212T103000Z
+SUMMARY:[리센느] MBC <놀면 뭐하니? '95 서울가요제>
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1152997@rescene-todo
 DTSTAMP:20261212T000000Z
 DTSTART:20261212T093000Z
@@ -2206,7 +2217,7 @@ UID:mnet-6adc139b5aa3932ecf5898af@rescene-todo
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:[리센느] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN
+SUMMARY:[리센느] 2026 뮤직뱅크 글로벌 페스티벌 in JAPAN
 DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
@@ -2258,8 +2269,8 @@ UID:mnet-6af50e7574c3d63faa38c626@rescene-todo
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:[리센느] 2026 SBS 가요대전
-DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+SUMMARY:[리센느] 2026 SBS 가요대전 30th
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
@@ -2300,6 +2311,17 @@ DTEND;VALUE=DATE:20261230
 SUMMARY:[리센느] MC <2026 MBC 방송연예대상>
 DESCRIPTION:방송 · blip · https://s.blip.kr/s/cbd450c9
 URL:https://s.blip.kr/s/cbd450c9
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b1bc554cec03038848ccd91@rescene-todo
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T115000Z
+DTEND:20261229T125000Z
+SUMMARY:[리센느] 2026 MBC 방송연예대상
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1151908@rescene-todo
