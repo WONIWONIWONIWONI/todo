@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:31:12+09:00",
+ "updated": "2026-12-13T22:01:06+09:00",
  "mnet_updated": "2026-12-11T19:01:09+09:00",
  "mnet_hash": "2b7f57ca345a386c",
  "months": {
@@ -2622,6 +2622,17 @@
     "link": "https://s.blip.kr/s/cbd450c9"
    },
    {
+    "id": "1156453",
+    "date": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:30",
+    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/7ad46ec9"
+   },
+   {
     "id": "1151908",
     "date": "2026-12-31",
     "end": "2026-12-31",
@@ -2761,6 +2772,17 @@
      "미나미"
     ],
     "link": "https://s.blip.kr/s/cbd450c9"
+   },
+   {
+    "id": "1156453",
+    "date": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:30",
+    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/7ad46ec9"
    },
    {
     "id": "1151908",
