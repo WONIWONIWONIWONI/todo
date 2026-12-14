@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:01:07+09:00",
+ "updated": "2026-12-14T16:31:07+09:00",
  "mnet_updated": "2026-12-11T19:01:09+09:00",
  "mnet_hash": "2b7f57ca345a386c",
  "months": {
@@ -2537,6 +2537,17 @@
      "제나"
     ],
     "link": "https://s.blip.kr/s/4926a939"
+   },
+   {
+    "id": "1156639",
+    "date": "2026-12-14",
+    "end": "2026-12-14",
+    "time": "09:13",
+    "title": "〈NOTES : BLOOMING〉 대전, 광주, 부산 공연 확정 안내 (Notice)",
+    "type": "이벤트",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/8caf875a"
    },
    {
     "id": "1156202",
