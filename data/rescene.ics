@@ -2426,6 +2426,17 @@ LOCATION:인천 남동체육관
 URL:https://s.blip.kr/s/ccaeb31f
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6ae5f6475e04b81dc54f1f05@rescene-todo
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T090000Z
+DTEND:20270131T100000Z
+SUMMARY:[리센느] [PULSE] 대면/영상통화 팬사인회 by MUSIC&DRAMA
+DESCRIPTION:팬사인회 · Mnet Plus · https://artist.mnetplus.world/main
+ /stg/rescene-official/schedule/2027/01
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/0
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:mnet-6b1bc230cec03038848ccd89@rescene-todo
 DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
