@@ -2289,6 +2289,16 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/f18f6c00
 URL:https://s.blip.kr/s/f18f6c00
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1156987@rescene-todo
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T113000Z
+DTEND:20261218T123000Z
+SUMMARY:[리센느] 카드 한 장에 우정이 흔들리는 줄은 몰랐
+ 습니다만?
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/b6c0f3aa
+URL:https://s.blip.kr/s/b6c0f3aa
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1153462@rescene-todo
 DTSTAMP:20261219T000000Z
 DTSTART:20261219T050000Z
