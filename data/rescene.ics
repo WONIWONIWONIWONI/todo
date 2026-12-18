@@ -2218,7 +2218,7 @@ DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[리센느] 2026 뮤직뱅크 글로벌 페스티벌 in JAPAN
-DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
@@ -2289,6 +2289,18 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/f18f6c00
 URL:https://s.blip.kr/s/f18f6c00
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b253e482ed338050cf9724f@rescene-todo
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T113000Z
+DTEND:20261218T123000Z
+SUMMARY:[리센느] ENA  <카드 한 장에 우정이 흔들리는 줄은 
+ 몰랐습니다만? (카우몰)
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1156987@rescene-todo
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T113000Z
@@ -2344,7 +2356,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[리센느] 2026 SBS 가요대전 30th
-DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
@@ -2398,6 +2410,18 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b254087294fb048de2c3a18@rescene-todo
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T113000Z
+DTEND:20261230T123000Z
+SUMMARY:[리센느] KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN
+ >
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1156453@rescene-todo
 DTSTAMP:20261230T000000Z
 DTSTART:20261230T113000Z
@@ -2412,7 +2436,7 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[리센느] 2026 MBC 가요대제전
-DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
@@ -2444,6 +2468,28 @@ SUMMARY:[리센느] 제41회 골든디스크어워즈 with MBBank
 DESCRIPTION:공연 · blip · https://s.blip.kr/s/1b898e31
 LOCATION:'VIETNAM EXPOSITION CENTER' Special Outdoor Stage
 URL:https://s.blip.kr/s/1b898e31
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b253f062ed338050cf97250@rescene-todo
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T110000Z
+DTEND:20270110T120000Z
+SUMMARY:[리센느] 제41회 골든디스크 어워즈
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2027/01
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/0
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b253f8f294fb048de2c3a17@rescene-todo
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:[리센느] 제3회 디 어워즈 (D AWARDS 2027)
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2027/01
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/0
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1154392@rescene-todo
