@@ -1900,7 +1900,7 @@ UID:mnet-6b002a95a938105b2805bb9b@rescene-todo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:[리센느] 와키윌리 팝업스토어
+SUMMARY:[리센느] 와키윌리 X 원이 팝업 - 윈터 홈파티
 DESCRIPTION:행사 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
@@ -2262,6 +2262,17 @@ DESCRIPTION:이벤트 · blip · https://s.blip.kr/s/8caf875a
 URL:https://s.blip.kr/s/8caf875a
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b254520294fb048de2c3a1a@rescene-todo
+DTSTAMP:20261214T000000Z
+DTSTART:20261214T090000Z
+DTEND:20261214T100000Z
+SUMMARY:[리센느] Mnet <MY FIRST MAMA>
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1156202@rescene-todo
 DTSTAMP:20261214T000000Z
 DTSTART:20261214T090000Z
@@ -2390,6 +2401,17 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/24974e1f
 URL:https://s.blip.kr/s/24974e1f
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b2546ca294fb048de2c3a1b@rescene-todo
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T122000Z
+DTEND:20261226T132000Z
+SUMMARY:[리센느] 40주년 2026 KBS 연예대상 축하 공연
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1149817@rescene-todo
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -2403,7 +2425,7 @@ UID:mnet-6b1bc554cec03038848ccd91@rescene-todo
 DTSTAMP:20261229T000000Z
 DTSTART:20261229T115000Z
 DTEND:20261229T125000Z
-SUMMARY:[리센느] 2026 MBC 방송연예대상
+SUMMARY:[리센느] 2026 MBC 방송연예대상 MC&시상자
 DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
