@@ -2344,6 +2344,17 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b2624d66b56d679f264eb77@rescene-todo
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T093000Z
+DTEND:20261219T103000Z
+SUMMARY:[리센느] MBC <놀면 뭐하니? '95 서울가요제>
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1156167@rescene-todo
 DTSTAMP:20261219T000000Z
 DTSTART:20261219T093000Z
