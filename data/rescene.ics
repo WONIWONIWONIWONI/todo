@@ -2373,17 +2373,6 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/4fd050c4
 URL:https://s.blip.kr/s/4fd050c4
 END:VEVENT
 BEGIN:VEVENT
-UID:mnet-6af50e7574c3d63faa38c626@rescene-todo
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:[리센느] 2026 SBS 가요대전 30th
-DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
- escene-official/schedule/2026/12
-URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
- 2
-END:VEVENT
-BEGIN:VEVENT
 UID:blip-1131475@rescene-todo
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
@@ -2392,6 +2381,17 @@ SUMMARY:[리센느] 2026 SBS 가요대전
 DESCRIPTION:공연 · blip · https://s.blip.kr/s/0f3ccb74
 LOCATION:KINTEX
 URL:https://s.blip.kr/s/0f3ccb74
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6af50e7574c3d63faa38c626@rescene-todo
+DTSTAMP:20261224T000000Z
+DTSTART:20261224T073000Z
+DTEND:20261224T083000Z
+SUMMARY:[리센느] 2026 SBS 가요대전 30th
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1151907@rescene-todo
@@ -2499,17 +2499,6 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/7ad46ec9
 URL:https://s.blip.kr/s/7ad46ec9
 END:VEVENT
 BEGIN:VEVENT
-UID:mnet-6b1ff66923e427634b1f403b@rescene-todo
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:[리센느] 2026 MBC 가요대제전
-DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
- escene-official/schedule/2026/12
-URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
- 2
-END:VEVENT
-BEGIN:VEVENT
 UID:blip-1151908@rescene-todo
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T100000Z
@@ -2517,6 +2506,17 @@ DTEND:20261231T110000Z
 SUMMARY:[리센느] UP코노2
 DESCRIPTION:방송 · blip · https://s.blip.kr/s/ec4ab326
 URL:https://s.blip.kr/s/ec4ab326
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b1ff66923e427634b1f403b@rescene-todo
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T115000Z
+DTEND:20261231T125000Z
+SUMMARY:[리센느] 2026 MBC 가요대제전
+DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1156602@rescene-todo
