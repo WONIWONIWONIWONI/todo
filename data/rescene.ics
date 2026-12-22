@@ -2443,6 +2443,30 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:mnet-6b29e6b8d9d9fa45b643394a@rescene-todo
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T050000Z
+DTEND:20261230T060000Z
+SUMMARY:[리센느] 2026 MBC 가요대제전 미나미 스페셜 무대 사
+ 전 녹화
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b29e6e3cc7f1f2547bff035@rescene-todo
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T063000Z
+DTEND:20261230T073000Z
+SUMMARY:[리센느] 2026 MBC 가요대제전 메이&제나 스페셜 무대
+  사전 녹화
+DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
+ escene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:mnet-6b254087294fb048de2c3a18@rescene-todo
 DTSTAMP:20261230T000000Z
 DTSTART:20261230T113000Z
