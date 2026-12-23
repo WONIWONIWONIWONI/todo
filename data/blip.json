@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:01:18+09:00",
+ "updated": "2026-12-23T20:31:09+09:00",
  "mnet_updated": "2026-12-22T16:01:11+09:00",
  "mnet_hash": "76b3f0fde94b74a8",
  "months": {
@@ -2636,6 +2636,17 @@
      "미나미"
     ],
     "link": "https://s.blip.kr/s/4fd050c4"
+   },
+   {
+    "id": "1159785",
+    "date": "2026-12-23",
+    "end": "2026-12-23",
+    "time": "20:00",
+    "title": "2026 KGMA Behind",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/b6ecbd87"
    },
    {
     "id": "1131475",
