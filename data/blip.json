@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:31:09+09:00",
+ "updated": "2026-12-25T14:01:13+09:00",
  "mnet_updated": "2026-12-22T16:01:11+09:00",
  "mnet_hash": "76b3f0fde94b74a8",
  "months": {
@@ -2672,6 +2672,17 @@
      "제나"
     ],
     "link": "https://s.blip.kr/s/cb23f5a7"
+   },
+   {
+    "id": "1160882",
+    "date": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "12:00",
+    "title": "Christmas Message 💌",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/b9e1f7f3"
    },
    {
     "id": "1155239",

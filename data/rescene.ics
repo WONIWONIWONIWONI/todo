@@ -2412,6 +2412,15 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/cb23f5a7
 URL:https://s.blip.kr/s/cb23f5a7
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1160882@rescene-todo
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T030000Z
+DTEND:20261225T040000Z
+SUMMARY:[리센느] Christmas Message 💌
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/b9e1f7f3
+URL:https://s.blip.kr/s/b9e1f7f3
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1155239@rescene-todo
 DTSTAMP:20261226T000000Z
 DTSTART:20261226T120000Z
