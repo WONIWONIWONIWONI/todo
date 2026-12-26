@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:01:13+09:00",
+ "updated": "2026-12-26T16:31:10+09:00",
  "mnet_updated": "2026-12-22T16:01:11+09:00",
  "mnet_hash": "76b3f0fde94b74a8",
  "months": {
@@ -2683,6 +2683,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/b9e1f7f3"
+   },
+   {
+    "id": "1161630",
+    "date": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "18:30",
+    "title": "놀면 뭐하니?",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/964fdea5"
    },
    {
     "id": "1155239",
