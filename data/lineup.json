@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:21:45+09:00",
+ "updated": "2026-12-27T00:22:08+09:00",
  "shows": {
   "inkigayo": {
    "2026-11-29": {
@@ -21,11 +21,6 @@
    }
   },
   "musiccore": {
-   "2026-11-28": {
-    "rescene": false,
-    "ep": "972",
-    "link": "https://playvod.imbc.com/Templete/PreView?bid=1000788100000100000"
-   },
    "2026-12-05": {
     "rescene": false,
     "ep": "973",
