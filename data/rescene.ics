@@ -2450,6 +2450,27 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1161978@rescene-todo
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T040000Z
+DTEND:20261227T050000Z
+SUMMARY:[리센느] WITHMUU <2027 SEASON'S GREETINGS [PAGES OF YOUTH]> 대
+ 면 팬사인회
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/bee570aa
+URL:https://s.blip.kr/s/bee570aa
+END:VEVENT
+BEGIN:VEVENT
+UID:mnet-6b308b7c5b933a24b389a0d6@rescene-todo
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T060000Z
+DTEND:20261227T070000Z
+SUMMARY:[리센느] [2027 시즌그리팅] 대면 팬사인회 by 위드뮤
+DESCRIPTION:팬사인회 · Mnet Plus · https://artist.mnetplus.world/main
+ /stg/rescene-official/schedule/2026/12
+URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
+ 2
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1149817@rescene-todo
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -2468,6 +2489,15 @@ DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1161979@rescene-todo
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T010000Z
+DTEND:20261229T020000Z
+SUMMARY:[리센느] <2026 MBC 가요대제전> 사전 녹화
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/0913f307
+URL:https://s.blip.kr/s/0913f307
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6b1bc554cec03038848ccd91@rescene-todo
@@ -2503,6 +2533,16 @@ DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1161981@rescene-todo
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T063000Z
+DTEND:20261230T073000Z
+SUMMARY:[리센느] <2026 MBC 가요대제전> 스페셜 무대 사전 녹
+ 화
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/89f0c58c
+URL:https://s.blip.kr/s/89f0c58c
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6b254087294fb048de2c3a18@rescene-todo
@@ -2553,6 +2593,15 @@ DTEND:20261231T125000Z
 SUMMARY:[리센느] 2026 MBC 가요대제전:샤라웃
 DESCRIPTION:방송 · blip · https://s.blip.kr/s/84626afb
 URL:https://s.blip.kr/s/84626afb
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1161982@rescene-todo
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T141000Z
+DTEND:20270102T151000Z
+SUMMARY:[리센느] 전지적 참견 시점
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/62041489
+URL:https://s.blip.kr/s/62041489
 END:VEVENT
 BEGIN:VEVENT
 UID:blip-1148557@rescene-todo
