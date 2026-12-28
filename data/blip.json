@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:31:09+09:00",
+ "updated": "2026-12-28T19:01:29+09:00",
  "mnet_updated": "2026-12-28T18:01:25+09:00",
  "mnet_hash": "39641e9f4ddfa36c",
  "months": {
@@ -2742,6 +2742,19 @@
     "link": "https://s.blip.kr/s/1c7044a7"
    },
    {
+    "id": "1162407",
+    "date": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "18:00",
+    "title": "Love me",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/24663fe0"
+   },
+   {
     "id": "1149817",
     "date": "2026-12-29",
     "end": "2026-12-29",
@@ -2974,6 +2987,19 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/1c7044a7"
+   },
+   {
+    "id": "1162407",
+    "date": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "18:00",
+    "title": "Love me",
+    "type": "방송",
+    "place": "",
+    "members": [
+     "미나미"
+    ],
+    "link": "https://s.blip.kr/s/24663fe0"
    },
    {
     "id": "1149817",
