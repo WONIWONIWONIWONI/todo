@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:31:10+09:00",
+ "updated": "2026-12-28T14:31:12+09:00",
  "mnet_updated": "2026-12-27T18:31:10+09:00",
  "mnet_hash": "a2257d9695076ac1",
  "months": {
@@ -2718,6 +2718,17 @@
     "link": "https://s.blip.kr/s/bee570aa"
    },
    {
+    "id": "1162294",
+    "date": "2026-12-27",
+    "end": "2026-12-28",
+    "time": "16:40",
+    "title": "📽2026 가요대전 30TH 4K (멤버) 'Perfect Man (원곡: 신화) (2002)'",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/1c7044a7"
+   },
+   {
     "id": "1149817",
     "date": "2026-12-29",
     "end": "2026-12-29",
@@ -2939,6 +2950,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/bee570aa"
+   },
+   {
+    "id": "1162294",
+    "date": "2026-12-27",
+    "end": "2026-12-28",
+    "time": "16:40",
+    "title": "📽2026 가요대전 30TH 4K (멤버) 'Perfect Man (원곡: 신화) (2002)'",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/1c7044a7"
    },
    {
     "id": "1149817",

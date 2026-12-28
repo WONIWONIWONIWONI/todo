@@ -2471,6 +2471,16 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1162294@rescene-todo
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T074000Z
+DTEND:20261227T084000Z
+SUMMARY:[리센느] 📽2026 가요대전 30TH 4K (멤버) 'Perfect Man (
+ 원곡: 신화) (2002)'
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/1c7044a7
+URL:https://s.blip.kr/s/1c7044a7
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1149817@rescene-todo
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261229
