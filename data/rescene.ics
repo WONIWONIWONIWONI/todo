@@ -2500,15 +2500,6 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/24663fe0
 URL:https://s.blip.kr/s/24663fe0
 END:VEVENT
 BEGIN:VEVENT
-UID:blip-1149817@rescene-todo
-DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:[리센느] MC <2026 MBC 방송연예대상>
-DESCRIPTION:방송 · blip · https://s.blip.kr/s/cbd450c9
-URL:https://s.blip.kr/s/cbd450c9
-END:VEVENT
-BEGIN:VEVENT
 UID:mnet-6b2a1072cc7f1f2547bff0b5@rescene-todo
 DTSTAMP:20261229T000000Z
 DTSTART:20261229T010000Z
@@ -2538,6 +2529,15 @@ DESCRIPTION:방송 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2026/12
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1149817@rescene-todo
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T115000Z
+DTEND:20261229T125000Z
+SUMMARY:[리센느] MC <2026 MBC 방송연예대상>
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/cbd450c9
+URL:https://s.blip.kr/s/cbd450c9
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6b29e6b8d9d9fa45b643394a@rescene-todo
