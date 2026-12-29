@@ -2616,6 +2616,15 @@ URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2026/1
  2
 END:VEVENT
 BEGIN:VEVENT
+UID:blip-1162758@rescene-todo
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T115000Z
+DTEND:20261230T125000Z
+SUMMARY:[리센느] <2026 SBS 연예대상> 축하무대
+DESCRIPTION:방송 · blip · https://s.blip.kr/s/e2afa91c
+URL:https://s.blip.kr/s/e2afa91c
+END:VEVENT
+BEGIN:VEVENT
 UID:blip-1151908@rescene-todo
 DTSTAMP:20261231T000000Z
 DTSTART:20261231T100000Z

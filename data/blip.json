@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:01:12+09:00",
+ "updated": "2026-12-29T18:31:14+09:00",
  "mnet_updated": "2026-12-28T18:01:25+09:00",
  "mnet_hash": "39641e9f4ddfa36c",
  "months": {
@@ -2817,6 +2817,17 @@
     "link": "https://s.blip.kr/s/7ad46ec9"
    },
    {
+    "id": "1162758",
+    "date": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:50",
+    "title": "<2026 SBS 연예대상> 축하무대",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/e2afa91c"
+   },
+   {
     "id": "1151908",
     "date": "2026-12-31",
     "end": "2026-12-31",
@@ -3062,6 +3073,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/7ad46ec9"
+   },
+   {
+    "id": "1162758",
+    "date": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:50",
+    "title": "<2026 SBS 연예대상> 축하무대",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/e2afa91c"
    },
    {
     "id": "1151908",
