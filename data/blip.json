@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:31:14+09:00",
+ "updated": "2026-12-30T20:31:12+09:00",
  "mnet_updated": "2026-12-28T18:01:25+09:00",
  "mnet_hash": "39641e9f4ddfa36c",
  "months": {
@@ -2806,6 +2806,17 @@
     "link": "https://s.blip.kr/s/89f0c58c"
    },
    {
+    "id": "1163202",
+    "date": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:00",
+    "title": "BASE NOTE",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/d0882714"
+   },
+   {
     "id": "1156453",
     "date": "2026-12-30",
     "end": "2026-12-30",
@@ -3062,6 +3073,17 @@
      "제나"
     ],
     "link": "https://s.blip.kr/s/89f0c58c"
+   },
+   {
+    "id": "1163202",
+    "date": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "20:00",
+    "title": "BASE NOTE",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/d0882714"
    },
    {
     "id": "1156453",
