@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T20:31:12+09:00",
- "mnet_updated": "2026-12-28T18:01:25+09:00",
- "mnet_hash": "39641e9f4ddfa36c",
+ "updated": "2027-01-01T00:01:27+09:00",
+ "mnet_updated": "2027-01-01T00:01:27+09:00",
+ "mnet_hash": "19b1b0a82a653715",
  "months": {
   "2026-10": [
    {
@@ -3312,6 +3312,54 @@
     ],
     "link": "https://s.blip.kr/s/d88c80f4"
    }
+  ],
+  "2027-03": [
+   {
+    "id": "730672",
+    "date": "2027-03-01",
+    "end": "2027-03-01",
+    "time": "",
+    "title": "'YoYo' 발매 3주년",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/01528e04"
+   },
+   {
+    "id": "730747",
+    "date": "2027-03-26",
+    "end": "2027-03-26",
+    "time": "",
+    "title": "<Re:Scene> 발매 3주년",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/ce4f9a29"
+   },
+   {
+    "id": "1063295",
+    "date": "2027-03-26",
+    "end": "2027-03-26",
+    "time": "",
+    "title": "RESCENE 데뷔 3주년",
+    "type": "기념일",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/e7ab672e"
+   },
+   {
+    "id": "731212",
+    "date": "2027-05-25",
+    "end": "2027-05-25",
+    "time": "",
+    "title": "HAPPY WONI DAY!",
+    "type": "기념일",
+    "place": "",
+    "members": [
+     "원이"
+    ],
+    "link": "https://s.blip.kr/s/d88c80f4"
+   }
   ]
  },
  "mnet": {
@@ -3865,6 +3913,7 @@
     "title": "🎂 RESCENE 3RD ANNIVERSARY 🎂",
     "type": "기념일"
    }
-  ]
+  ],
+  "2027-04": []
  }
 }
