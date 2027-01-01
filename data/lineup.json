@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:21:46+09:00",
+ "updated": "2027-01-02T00:21:28+09:00",
  "shows": {
   "inkigayo": {
    "2026-12-06": {
@@ -8,13 +8,7 @@
     "link": "https://programs.sbs.co.kr/enter/gayo/board/54772?cmd=view&page=1&board_no=152469"
    }
   },
-  "musicbank": {
-   "2026-12-04": {
-    "rescene": false,
-    "ep": "",
-    "link": "https://program.kbs.co.kr/2tv/enter/musicbank/board.html?smenu=9725de&bbs_loc=T2000-0027-04-22552,read,,391,1534765"
-   }
-  },
+  "musicbank": {},
   "musiccore": {
    "2026-12-05": {
     "rescene": false,
