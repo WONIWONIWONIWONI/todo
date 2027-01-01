@@ -2340,16 +2340,6 @@ DESCRIPTION:방송 · blip · https://s.blip.kr/s/62041489
 URL:https://s.blip.kr/s/62041489
 END:VEVENT
 BEGIN:VEVENT
-UID:blip-1148557@rescene-todo
-DTSTAMP:20270110T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:[리센느] 제41회 골든디스크어워즈 with MBBank
-DESCRIPTION:공연 · blip · https://s.blip.kr/s/1b898e31
-LOCATION:'VIETNAM EXPOSITION CENTER' Special Outdoor Stage
-URL:https://s.blip.kr/s/1b898e31
-END:VEVENT
-BEGIN:VEVENT
 UID:mnet-6b253f062ed338050cf97250@rescene-todo
 DTSTAMP:20270110T000000Z
 DTSTART:20270110T110000Z
@@ -2359,6 +2349,16 @@ DESCRIPTION:공연 · Mnet Plus · https://artist.mnetplus.world/main/stg/r
  escene-official/schedule/2027/01
 URL:https://artist.mnetplus.world/main/stg/rescene-official/schedule/2027/0
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:blip-1148557@rescene-todo
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T110000Z
+DTEND:20270110T120000Z
+SUMMARY:[리센느] 제41회 골든디스크어워즈 with MBBank
+DESCRIPTION:공연 · blip · https://s.blip.kr/s/1b898e31
+LOCATION:'VIETNAM EXPOSITION CENTER' Special Outdoor Stage / JTBC2
+URL:https://s.blip.kr/s/1b898e31
 END:VEVENT
 BEGIN:VEVENT
 UID:mnet-6b253f8f294fb048de2c3a17@rescene-todo
