@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:01:27+09:00",
+ "updated": "2027-01-01T12:31:06+09:00",
  "mnet_updated": "2027-01-01T00:01:27+09:00",
  "mnet_hash": "19b1b0a82a653715",
  "months": {
@@ -2864,6 +2864,17 @@
     "link": "https://s.blip.kr/s/84626afb"
    },
    {
+    "id": "1164103",
+    "date": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "07:40",
+    "title": "모닝와이드 3부",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/ffa41f8b"
+   },
+   {
     "id": "1161982",
     "date": "2027-01-02",
     "end": "2027-01-03",
@@ -3131,6 +3142,17 @@
     "place": "",
     "members": [],
     "link": "https://s.blip.kr/s/84626afb"
+   },
+   {
+    "id": "1164103",
+    "date": "2027-01-01",
+    "end": "2027-01-01",
+    "time": "07:40",
+    "title": "모닝와이드 3부",
+    "type": "방송",
+    "place": "",
+    "members": [],
+    "link": "https://s.blip.kr/s/ffa41f8b"
    },
    {
     "id": "1161982",
